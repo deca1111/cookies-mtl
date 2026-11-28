@@ -16,9 +16,11 @@ A public map of every cookie I've tasted in Montreal, each one rated and located
 - **Free to run.** No paid third-party service: Vercel Blob was dropped once it was clear that every tile counted as a billable operation.
 - **Tested.** 86 test files (Vitest, Testing Library) and a load-test script that drives real browsers.
 
-| Dark theme with the list | Mobile |
+![A cookie card: rating, review, address, directions](docs/screenshots/cookie-card.png)
+
+| Dark theme with the list | A cookie card on mobile |
 |---|---|
-| ![List view, dark theme](docs/screenshots/list-dark.png) | ![Mobile view](docs/screenshots/mobile-dark.png) |
+| ![List view, dark theme](docs/screenshots/list-dark.png) | ![Cookie card on mobile](docs/screenshots/cookie-card-mobile.png) |
 
 ## Built with
 
