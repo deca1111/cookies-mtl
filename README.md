@@ -64,3 +64,7 @@ npm run tiles:render   # about 15 min: headless Chrome render to public/tiles, t
 ```
 
 For any visual change, bump `PATH_VERSION` in `scripts/render-tiles.mjs` **and** the `tiles/v1/…` path in `src/lib/tile-math.ts` and `src/components/RasterMap.tsx` before regenerating, so browser caches are invalidated.
+
+## License
+
+The source code is released under the [MIT License](LICENSE). The Cookies Club brand assets (logo, banner, cookie artwork, icons), the screenshots and the content of the live site are **not** covered and remain all rights reserved. Fonts and map data keep their own licenses: see [LICENSE](LICENSE) for details. Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
